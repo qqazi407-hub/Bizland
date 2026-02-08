@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website with Login</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+    body {
+        background-color: #f0f2f5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .container {
+        background-color: white;
+        padding: 25px;
+        width: 300px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background-color: #056594;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #034d6f;
+    }
+    #site-content {
+        display: none;
+        padding: 20px;
+        max-width: 800px;
+        margin: auto;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+    
+<section>
+
+<!-- Login Form -->
+<div class="container" id="login-box">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Enter Username" required>
+    <input type="password" id="password" placeholder="Enter Password" required>
+      <a href="Home.html"><button onclick="login()">Login</button></a>
+   
+    <p id="error" style="color:red; margin-top:10px;"></p>
+  
+</div>
+
+
+</section>
+
+
+<script>
+    function login() {
+        let user = document.getElementById("username").value;
+        let pass = document.getElementById("password").value;
+        let errorMsg = document.getElementById("error");
+
+        // Simple demo credentials
+        if (user === "admin" && pass === "12345") {
+            document.getElementById("login-box").style.display = "none";
+            document.getElementById("site-content").style.display = "block";
+            document.getElementById="#"
+        } else {
+            errorMsg.textContent = "Invalid Username or Password!";
+        }
+    }
+</script>
+
+</body>
+</html>

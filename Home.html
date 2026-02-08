@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+     <title>Document</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+ 
+
+    <style>
+        .header-1{
+            background-color: #0e0e79;
+            height:40px ;
+            padding-top: 10px;
+            padding-bottom:10px ;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+        .header-1 h4{
+            color: #ffffff;
+            /* margin-left:450px ; */
+        }
+        .download-btn{
+            height:50px ;
+            width:150px ;
+            padding-right:30px ;
+           margin-top:-15px ;
+           padding-left:10px ;
+           background-color:skyblue;
+            
+        }
+        .download-btn:hover{
+            background-color: rgb(47, 173, 223);
+        }
+        .list{
+            margin-left:450px ;
+        }
+        h3{
+            margin-left:100px ;
+        }
+        .sect-head{
+  background-color:#ffffff ;
+  padding:20px ;
+  margin-top:-10px ;
+  margin-bottom:-10px ;
+}
+.banner{
+    margin-top:-10px ;
+    padding-top:150px ;
+    background-color: aliceblue;
+    height:500px ;
+    background-image:url('hero-bg.jpg') ;
+    background-position:center ;
+    background-repeat: no-repeat;
+    background-size: cover;
+   overlay:black ;
+}
+.banner h1{
+    color:black;
+    text-align:left;
+    margin-left:50px ;
+    font-size:60px ;
+}
+.banner p{
+    margin-top:10px ;
+    margin-left:50px ;
+    color: rgb(46, 44, 44);
+   width:450px ;
+}
+.banner button{
+    margin-left:50px ;
+    padding:10px 20px ;
+    background-color: blue;
+    border-radius:5px ;
+    border:0px ;
+    color: #ffffff;
+}
+.boxes{
+    margin-top:100px ;
+    margin-bottom:50px ;
+    padding-left:70px ;
+    
+   
+}
+
+.overlay-box{
+    margin-top:30px ;
+    margin-bottom:30px ;
+    padding-top:30px ;
+    width:250px ;
+    height:250px ;
+    background-color: #ffffff;
+    margin-left:30px ;
+    box-shadow: 0px 0px 10px 5px rgb(236, 232, 232) ;
+    
+
+}
+.row{
+    margin-left: 50px;
+    
+}
+.about-section{
+padding-top:80px ;
+    padding-bottom:100px ;
+    margin-bottom:100px ;
+    background-color: aliceblue;
+}
+.about-h5{
+  color: blue;
+  border: 0px;
+  border-radius:15px ;
+padding-top:5px ;
+padding-bottom:5px ;
+padding-left:10px ;
+padding-right:10px ;
+  background-color: #fafafa;
+  margin-left: 580px;
+  align-self: center;
+  width: fit-content;
+ 
+
+}
+
+.about-section h1{
+  text-align: center;
+  padding-bottom:50px ;
+
+}
+.about-section h3{
+  margin-right:20px ;
+margin-top:30px ;
+margin-left:-30px ;
+padding-left:10px;
+font-size:35px ;
+
+}
+.about-section i{
+margin-top:15px ;
+  font-size:25px ;
+  padding-bottom:-20px ;
+  /* color: #ffffff; */
+}
+.about-section i:hover{
+  color:blue ;
+}
+.about-section h4{
+  margin-left:45px ;
+  margin-top:-25px ;
+}
+.about-section p{
+margin-right:60px ;
+margin-left:40px ;
+
+}
+
+.progress-bar-container{
+    width:500px ;
+    background-color: rgb(239, 239, 243);
+    height:10px ;
+    /* padding:2px ; */
+    
+    margin-bottom:20px ;
+    margin-left:20px ;
+    
+}
+.progress-bar{
+    background-color: blue;
+    height: 10px;
+}
+.percentage{
+    margin-left:25px ;
+    
+   
+}
+.per{
+
+    margin-left:400px ;
+}
+.box{
+    width:200px ;
+    height:150px ;
+    background-color: aliceblue;
+    margin-left:15px ;
+    border-radius:5px ;
+    border:0px ;
+    padding-left:20px ;
+    padding-right:20px ;
+}
+.service{
+  margin-left:80px ;
+}
+
+.ser{
+  width:420px ;
+  margin-left:-30px ;
+  padding-right:40px ;
+  padding-left:40px ;
+  margin-top:30px ;
+  margin-bottom:30px ;
+
+}
+.service p{
+  text-align: center;
+}
+.service-btn{
+  padding:5px 20px ;
+  border: 0px;
+  border-radius: 15px;
+  font-weight: 700;
+  color:blue ;
+  margin-left:600px ;
+  margin-bottom:10px ;
+}
+.ser-h2{
+  text-align: center;
+  margin-top:10px ;
+  margin-bottom:30px ;
+}
+.service h4{
+  text-align: center;
+}
+.service h4:hover{
+color:blue ;
+}
+
+.logos{
+    padding:50px ;
+   height: 150px;
+    background-color: aliceblue;
+    margin-bottom:100px ;
+
+}
+.logos:hover .logos-img{
+    transform:translateX(-100px) ;
+    transition: all 10s;
+}
+body{
+    overflow-x: hidden;
+}
+div{
+   opacity: 0; /* hidden initially */
+      transform: translateY(50px);
+      transition: all 1s ease;
+    }
+ div.active {
+      opacity: 1;
+      transform: translateY(0)
+ }
+ section{  
+  transform:translateY( 50px) ;
+      transition: all 1s ease;
+
+ }
+ section.active {
+      opacity: 1;
+      transform: translateY(0)
+ }
+ .portfolio-btn{
+  padding:5px 15px ;
+  background-color: #f5f9ff;
+  color:blue ;
+  margin-left:600px ;
+  border:0px ;
+  border-radius:15px ;
+  font-weight: 700;
+
+ }
+.h2{
+  text-align: center;
+  font-size: 40px;
+}
+    .col4{
+            display: flex;
+            flex-direction: column;
+            margin-left:-50px ;
+            width:400px ;
+          
+        }
+       .col5{
+            display: flex;
+            flex-direction:column;
+            margin-left:-50px ;
+            width:400px ;
+          
+        }
+       .col4 img{
+            margin-top:20px ;
+            width:330px ;
+            margin-right:20px ;
+        }
+        .col5 img{
+          width: 330px;
+          margin-right:20px ;
+           /* margin-top:-150px ; */
+        }
+        .tab{
+            margin-left:150px ;
+
+        }
+        .nav{
+          margin-left:350px ;
+        } 
+        /* .nav-item{
+          margin-left:15px ;
+        } */
+
+        .carousel-item {
+  background-image:url('logos/testimonials-bg.jpg') ;
+  height:500px ;
+  background-position:center ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 50px;
+}
+.carousel-item h4{
+  color: #ffffff;
+}
+.carousel-item p{
+  color: #ffffff;
+}
+
+.carousel-item img{
+  margin-top:180px ;
+ margin-left:600px ;
+  width:130px ;
+  border-radius:150px ;
+}
+@keyframes position {
+  0%{
+  margin-left:50px ;
+
+  }
+  25%{
+   margin-left:50px ;
+  }
+  50%{
+ margin-left:50px ;
+ 
+  }
+  75%{
+  
+ margin-left: 50px;
+    
+  }
+  100%{
+   margin-left:50px ;
+    
+  }
+
+}
+
+.icon-box{
+  margin-top:50px ;
+}
+.icon-box h2{
+  text-align: center;
+}
+.icon-box p{
+  text-align: center;
+}
+
+.icon{
+  font-size:25px ;
+ 
+  margin-top:30px ;
+  margin-left:120px ;
+}
+.logos img{
+     width: 100px;
+ margin-left:30px ;
+   animation:position 15s 0s infinite ;
+  }
+
+  .team-btn{
+            padding:5px 15px ;
+  /* background-color: #f5f9ff; */
+  color:blue ;
+  margin-left:530px ;
+  border:0px ;
+  border-radius:15px ;
+  font-weight: 700;
+        }
+        .team-section{
+          /* background-color: #f5f9ff; */
+       margin-top:80px ;
+          padding-top:50px ;
+          padding-bottom:50px ;
+          /* padding: right 50px !important; ; */
+          width: 100% !important; ;
+          margin-right: 150px !important; ;
+        }
+        .team-section h2{
+          text-align: center;
+          margin-top:10px ;
+          margin-bottom: 30px;
+          margin-left:-80px ;
+        }
+        .team-section .col-3{
+          width:250px ;
+          margin-left:20px ;
+          /* padding-left:60px ; */
+
+         
+        }
+        .team-section .card{
+          margin-left: -85px;
+          width:250px ;
+          margin-bottom:50px ;
+        
+          
+        }
+        .pricing button{
+               padding:5px 15px ;
+  /* background-color: #f5f9ff; */
+  color:blue ;
+  margin-left:450px ;
+  border:0px ;
+  border-radius:15px ;
+  font-weight: 700; 
+  margin-top:30px ;
+        }
+        .pricing h2{
+          margin-left:350px ;
+          margin-bottom:-30px ;
+          
+        }
+         .pricing-sect{
+    margin-top:80px ;
+    margin-bottom:30px ;
+    margin-left:-100px ;
+  }
+ 
+  .bussiness-card{
+    background-color:blue ;
+  }
+
+
+  .accordion-sect{
+ /* background-color:#f5f9ff ; */
+ /* padding-top:50px ; */
+ padding-bottom:50px ;
+ /* margin-top:30px ; */
+ margin-bottom:30px ;
+ margin-right:250px ;
+ width: 100%;
+}
+.accordion-sect .btn{
+  color:blue ;
+  margin-left:480px ;
+  margin-bottom:10px ;
+  font-weight: 700;
+  padding:5px 15px ;
+  background-color: #f5f5f5;
+  border:0px ;
+  border-radius:15px ;
+}
+.accordion-sect h2{
+  text-align: center;
+ 
+}
+.accordians{
+  margin-top: 100px;
+  margin-bottom: 100px;
+  width:1000px ;
+  margin-left:20px ;
+ 
+}
+
+.accordians h5:hover{
+  color:blue ;
+ 
+}
+
+.accordion-body{
+  background-color: blue;
+  color: white;
+}
+.accordion-item{
+  margin-top:20px ;
+  border-radius: 10px 10px 10px 10px;
+}
+
+  .form-sect{
+    margin-top:80px ;
+  }
+  .form-sect h2{
+    text-align: center;
+    font-size:45px ;
+    margin-bottom:10px ;
+    margin-left:-80px ;
+  }
+
+  .form-sect button{
+    border: 0px;
+    background-color: #f5f9ff;
+    color:blue ;
+    font-weight: 700;
+    padding: 5px 25px;
+    border-radius:15px ;
+    margin-left: 450px;
+    margin-bottom: 20px;
+  }
+   
+  form{
+    background-color: #ffffff;
+    padding:20px 30px ;
+   margin-top:30px ;
+   margin-bottom:30px ;
+   /* margin-right:10px ; */
+   /* margin-left:30px ; */
+    box-shadow:0px 0px 5px 1px gray;
+    padding-bottom:50px ;
+  }
+  .text-area{
+        /* margin-left:80px; */
+        /* margin-top:-190px ; */
+        height: 180px;
+        /* width:540px; */
+        margin-bottom: 10px;
+        resize: none;
+        border:1px solid #f5f5f5 ;
+      }
+   
+  .address{
+    background-color: #ffffff;
+    /* margin:30px 50px ; */
+    padding:50px 30px ;
+    margin-top:30px ;
+    margin-bottom:30px ;
+    margin-left:-70px ;
+    width:500px ;
+    box-shadow:0px 0px 5px 1px gray;
+  }
+
+  .address h4{
+    margin-left:70px ;
+    margin-top:-30px ;
+    
+  }
+   .address p{
+    margin-left:70px ;
+    
+  }
+  .address i{
+    font-size:25px ;
+
+  }
+  body{
+    overflow-x: hidden;
+  }
+  .last-sect{
+  /* background-color: #f5f9ff; */
+  height:300px ;
+  padding-top:30px ;
+  margin-bottom:50px ;
+  margin-top:50px ;
+}
+ 
+.last-sect h3{
+text-align: center;
+padding-top:50px ;
+margin-left:-120px ;
+}
+.last-sect p{
+  text-align: center;
+  margin-top:20px ;
+  margin-left:-100px ;
+}
+.last-sect input{
+  width:550px ;
+  height: 10px;
+  background-color: #ffffff;
+  margin-left:300px ;
+  border: 1px solid blue ;
+  margin-top:20px ;
+  margin-bottom:-45px ;
+  padding-bottom:50px ;
+}
+
+.sub-btn{
+  padding:14px 26px ;
+  background-color:blue ;
+  color: #ffffff;
+  border:0px ;
+  margin-left:730px ;
+  margin-top:-50px ;
+}
+footer{
+  padding-bottom:50px ;
+}
+.footer{
+  height:300px ;
+  margin-top:100px ;
+  display: flex;
+  flex-direction: row;
+ 
+  justify-content: space-around;
+  padding-top:80px ;
+ border-bottom: 1px solid gainsboro;
+margin-bottom:50px ;
+/* margin-left:80px ; */
+margin-right:80px ;
+} 
+.copy{
+  text-align: center;
+  padding-bottom:50px ;
+  margin-left:-50px ;
+}
+
+
+</style>
+   
+</head>
+<body>
+
+
+   <header>
+    <div class="header-1">
+        <div>
+            <img src="logos/bizland.png" width="170px" alt="">
+        </div>
+        <div> <h4>Bizland</h4></div>
+        <button class="download-btn">Download</button>
+    </div>
+         <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid sect-head">
+    <div> <h3>Bizland</h3></div> 
+   
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav list">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+           <li class="nav-item">
+          <a class="nav-link" href="#">Portfolio</a>
+           <li class="nav-item">
+          <a class="nav-link" href="#">Team</a>
+            <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+           <li class="nav-item">
+          <a class="nav-link" href="#">contact</a>
+        </li>
+        
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+</header> 
+<body>
+    
+<section class="banner">
+  <div>
+    <h1>Welcome to <span style="color:blue ;"> BizLand</span></h1>
+    <p>We are team of talented designers making websites with Bootstrap</p>
+    <button>Get Started</button>
+    </div>
+</section>
+<div class="container-fluid boxes">
+    <div class="row">
+        <div class="col-3 overlay-box">
+            <h4>Lorem Ipsum</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis sapiente earum iste architecto aut quam  </p>
+
+
+            </div>
+              <div class="col-3 overlay-box">
+            <h4>Lorem Ipsum</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis sapiente earum iste architecto aut quam </p>
+
+
+            </div>
+              <div class="col-3 overlay-box">
+            <h4>Lorem Ipsum</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis sapiente earum iste architecto aut quam  </p>
+
+
+            </div>
+              <div class="col-3 overlay-box">
+            <h4>Lorem Ipsum</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quis sapiente earum iste architecto aut quam .</p>
+
+
+            </div>
+
+        </div>
+        </div>
+        <section class="about-section">
+          <div>
+            <h5 class="about-h5">ABOUT</h5>
+            <h1>Find Out More <span style="color: blue;"> About Us</span></h1>
+            </div>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-5">
+                        <img src="about1.jpg" width="500px" alt="">
+                    </div>
+                    <div class="col-7">
+                        <h3>Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                         <div>
+                          <i class="fa fa-envelope"></i>
+                            <h4>Ullamco laboris nisi ut aliquip consequat</h4>
+                            <p>Magni facilis facilis repellendus cum excepturi quaerat praesentium  <br>libre trade</p>
+                         </div>
+                         <div>
+                          <i class="fa fa-envelope"></i>
+
+                            <h4>Magnam soluta odio exercitationem reprehenderi</h4>
+                            <p>Quo totam dolorum at pariatur aut distinctio dolorum laudantium <br> illo direna pasata redi</p>
+                         </div>
+                         <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+       <div class="container-fluid ">
+        <div class="row">
+            <div class="col-6">
+       <div class="percentage"> HTML<span class="per">100%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:100% ;">
+
+            </div>
+
+        </div>
+            </div>
+            <div class="col-6">
+         <div class="percentage">PHP<span class="per">80%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:80% ;">
+
+            </div>
+        </div>
+        </div>
+        </div>
+       </div>
+
+        <div class="container-fluid ">
+        <div class="row">
+            <div class="col-6">
+       <div class="percentage"> JAVASCRIPT<span class="per">80%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:80% ;">
+
+            </div>
+
+        </div>
+            </div>
+            <div class="col-6">
+         <div class="percentage"> wordpress<span class="per">97%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:97% ;">
+
+            </div>
+        </div>
+        </div>
+        </div>
+       </div>
+
+        <div class="container-fluid">
+        <div class="row">
+            <div class="col-6">
+       <div class="percentage">CSS<span class="per">90%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:90% ;">
+
+            </div>
+
+        </div>
+      </div>
+            <div class="col-6">
+         <div class="percentage">PHOTOSHOP<span class="per">80%</span> </div>
+        <div class="progress-bar-container">
+          
+            <div class="progress-bar" style="width:80% ;">
+
+            </div>
+        </div>
+        </div>
+        </div>
+       </div>
+
+        <div class="container-fluid ">
+    <div class="row">
+      
+   <div class="col-3 icon-box">
+<div class="card" style="width: 18rem;">
+<i class="fa fa-map icon"></i>
+ 
+  <div class="card-body">
+    <h2 class="card-title">232</h2>
+    <p class="card-text">Happy Clients</p>
+    
+  </div>
+  </div>
+</div>
+ <div class="col-3 icon-box">
+<div class="card" style="width: 18rem;">
+  <i class="fa fa-envelope icon"></i>
+ 
+  <div class="card-body">
+    <h2 class="card-title">521</h2>
+    <p class="card-text">Projects</p>
+    
+  </div>
+  </div>
+  </div>
+   <div class="col-3 icon-box">
+<div class="card" style="width: 18rem;">
+<i class="fa fa-phone icon"></i>
+ 
+  <div class="card-body">
+    <h2 class="card-title">1463</h2>
+    <p class="card-text">Hours of Support</p>
+    
+  </div>
+  </div>
+</div>
+ <div class="col-3 icon-box">
+<div class="card" style="width: 18rem;">
+<i class="fa fa-phone icon"></i>
+ 
+  <div class="card-body">
+    <h2 class="card-title">15</h2>
+    <p class="card-text">Hard Workers</p>
+    
+  </div>
+  </div>
+</div>
+</div>
+</div>  
+
+  <section class="logos">
+<img src="logos/client-1.png" class="logos-img"  width="130px">
+<img src="logos/client-2.png"   class="logos-img" width="130px">
+<img src="logos/client-3.png"   class="logos-img" width="130px">
+<img src="logos/client-4.png"   class="logos-img" width="130px">
+<img src="logos/client-5.png"   class="logos-img" width="130px">
+<img src="logos/client-6.png"  class="logos-img" width="130px">
+<img src="logos/client-7.png"  class="logos-img" width="130px">
+<img src="logos/client-8.png"  class="logos-img" width="130px">
+
+        </section>
+
+
+
+<div class="">
+
+  <button class="service-btn">services</button>
+  <h2 class="ser-h2"> Check  Our <span style="color:blue ;">Services </span></h2>
+</div>
+      <div class="container-fluid service ">
+    <div class="row">
+      
+   <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+<i class="fa fa-map icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Nesciunt Mete</h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt dolorem libero fuga, sed adipisci velit quibusdam harum, eos nam cumque sunt nisi id explicabo. Consequatur numquam quaerat est expedita tempore.</p>
+    
+  </div>
+  </div>
+</div>
+ <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+  <i class="fa fa-envelope icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Eosle Commodi</h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium aut quisquam obcaecati eos dolore ipsa, dolorem a aperiam facere id dicta ratione, ab dolor error assumenda iure nam amet veniam!</p>
+    
+  </div>
+  </div>
+  </div>
+   <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+<i class="fa fa-phone icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Ledo Markt</h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur illo, deserunt harum earum illum iure voluptas, eius soluta, est temporibus modi rerum nam excepturi dolorem dolore ullam iusto sed rem.</p>
+    
+  </div>
+  </div>
+</div>
+</div>
+</div>
+
+      <div class="container-fluid service ">
+    <div class="row">
+      
+   <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+ <i class="fa fa-map icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Asperiores Commodit</h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt neque animi esse, quas voluptate ducimus reiciendis repellendus facilis numquam expedita! Fugit minima nemo deserunt, dolor fuga aliquid dolorum repudiandae reiciendis?</p>
+    
+  </div>
+  </div>
+</div>
+ <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+<i class=" fa fa-envelope icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Velit Doloremque </h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae temporibus, omnis magni esse pariatur tempore a non quisquam eveniet molestias adipisci. Impedit dolores illum quisquam? Quibusdam veniam repudiandae sunt quis?</p>
+    
+  </div>
+  </div>
+  </div>
+   <div class="col-4 ser">
+<div class="card" style="width: 18rem;">
+ <i class="fa fa-phone icon"></i>
+ 
+  <div class="card-body">
+    <h4 class="card-title">Dolori architecto</h4>
+    <p class="card-text">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quibusdam error delectus laudantium fugiat cupiditate recusandae dignissimos, natus obcaecati, enim commodi earum totam, nesciunt ducimus. Harum quidem unde aspernatur porro odit.</p>
+    
+  </div>
+  </div>
+</div>
+</div>
+</div> 
+
+
+
+
+<!-- carusel  -->
+<div id="carouselExampleDark" class="carousel carousel-dark slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="4" aria-label="Slide 5"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="logos/testimonials-1.jpg" width="200px" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h4>Saul Goodman</h4>
+        <p> CEO & Founder</p>
+       <div><i class="fa fa-envelope"></i><i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i></div>
+        <p>Some representative placeholder content for the first slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="logos/testimonials-2.jpg" width="200px" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h4>Sara Willson</h4>
+        <p>Designer</p>
+         <div><i class="fa fa-envelope"></i><i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i></div>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="logos/testimonials-3.jpg" width="200px" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h4>Jena Karlis</h4>
+        <p>Store Owner</p>
+        <div><i class="fa fa-envelope"></i><i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i></div>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+      <div class="carousel-item" data-bs-interval="2000">
+      <img src="logos/testimonials-4.jpg" width="200px" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h4>Matt Bradon</h4>
+        <p>Freelancer</p>
+       <div><i class="fa fa-envelope"></i><i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i></div>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+      <div class="carousel-item" data-bs-interval="2000">
+      <img src="logos/testimonials-5.jpg" width="200px" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h4>John Lansern</h4>
+        <p>Entreprenur</p>
+         <div><i class="fa fa-envelope"></i><i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i> <i class="fa fa-envelope"></i></div>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+       
+
+
+<!-- portfolio section -->
+ <section >
+  <div>
+    <button class="portfolio-btn">Portfolio</button>
+    <h2 class="h2">Check Our <span style="color:blue ;">Portfolio</span> </h2>
+</div>
+     <!-- tabs section html -->
+   <section class="tab">
+ 
+
+ 
+ <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">All</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-App-tab" data-bs-toggle="pill" data-bs-target="#pills-App" type="button" role="tab" aria-controls="pills-App" aria-selected="false">App</button>
+  </li>
+    </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-Card-tab" data-bs-toggle="pill" data-bs-target="#pills-Card" type="button" role="tab" aria-controls="pills-Card" aria-selected="false">Card</button>
+  </li>
+    </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-web-tab" data-bs-toggle="pill" data-bs-target="#pills-web" type="button" role="tab" aria-controls="pills-web" aria-selected="false">Web</button>
+  </li>
+
+ 
+</ul>
+<div class="tab-content" id="pills-tabContent">
+  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+    <div class=" container-fluid tab-imgs">
+    <div class="row">
+        <div class="col-4 col4"> <img src="logos/masonry-portfolio-1.jpg"  width="100px">
+    <img src="logos/masonry-portfolio-6.jpg" width="100px" alt=""></div>
+    <div class=" col-4 col4"> <img src="logos/masonry-portfolio-2.jpg" width="100px" alt="">
+    <img src="logos/masonry-portfolio-5.jpg" width="100px" alt="">
+  <img src="logos/masonry-portfolio-9.jpg" width="100px" alt=""></div>
+    <div class=" col-4 col4"> <img src="logos/masonry-portfolio-3.jpg" width="100px" alt="">
+    <img src="logos/masonry-portfolio-4.jpg" width="100px" alt="">
+  <img src="logos/masonry-portfolio-7.jpg" width="100px" alt="">
+  <img src="logos/masonry-portfolio-8.jpg"  width="100px"></div> 
+ </div></div></div>
+ </div>
+  <!-- <div class="tab-pane fade  active" id="pills-profile" role="tabpanel" aria-labelledby="pills-App-tab" tabindex="0">
+   <div class="container-fluid">
+    <div class="row">
+      <div class="col-4 col5"> 
+        <img src="logos/masonry-portfolio-1.jpg" alt="">
+      </div>
+        <div class="col-4 col5"> 
+        <img src="logos/masonry-portfolio-4.jpg" alt="">
+      </div>
+        <div class="col-4 col5"> 
+        <img src="logos/masonry-portfolio-7.jpg" alt="">
+      </div>
+
+    </div>
+   </div>  
+  </div> -->
+  
+
+
+
+    <section class="team-section">
+<div>
+ <button class="team-btn">TEAM</button>
+ <h2>Our Hardworking <span style="color: blue;">Team</span> </h2>
+</div>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-3">
+<div class="card" style="width:;">
+  <img src="logos/team-1.jpg" class="card-img-top " alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Walter White</h5>
+    <p class="card-text">Chief Executive Officer</p>
+   
+  </div>
+  </div>
+</div>
+   <div class="col-3">
+<div class="card" style="width: ;">
+  <img src="logos/team-2.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Sarah Jhonson</h5>
+    <p class="card-text">Product Manager</p>
+ 
+  </div>
+  </div>
+</div>
+   <div class="col-3">
+<div class="card" style="width: ;">
+  <img src="logos/team-3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">William Anderson</h5>
+    <p class="card-text">CTO</p>
+    
+  </div>
+  </div>
+</div>
+   <div class="col-3">
+<div class="card" style="width: ;">
+  <img src="logos/team-4.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Amanda Jepson</h5>
+    <p class="card-text">Accountant</p>
+    
+  </div>
+  </div>
+</div>
+</div>
+</div>
+ 
+</section>
+
+<!-- pricing cards -->
+<div class="pricing">
+  <button>Pricing</button>
+  <h2>Check Our <span style="color:blue ;">Pricing</span>  </h2>
+</div>
+ <div class="container-fluid pricing-sect">
+<div class="row">
+<div class="col-3">
+
+<div class="card">
+  <div class="card-header">
+   <h6>Free</h6>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">$0 / month</h5>
+    <p class="card-text">Aida dere <br>
+Nec feugiat nisl <br>
+Nulla at volutpat dola <br>
+ <span style="text-decoration: line-through;">Pharetra massa <br>
+Massa ultricies mi </span></p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+</div>
+<div class="col-3">
+
+<div class="card">
+  <div class="card-header bussiness-card">
+<h6> Bussiness</h6>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">$19 / month</h5>
+    <p class="card-text">Aida dere <br>
+Nec feugiat nisl <br>
+Nulla at volutpat dola <br>
+Pharetra massa <br> 
+  <span style="text-decoration: line-through;">Massa ultricies mi </span></p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+</div>
+<div class="col-3">
+
+<div class="card">
+  <div class="card-header">
+   <h6>Developer</h6>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">$29 / month</h5>
+    
+    <p class="card-text">Aida dere <br>
+Nec feugiat nisl <br>
+Nulla at volutpat dola <br>
+Pharetra massa <br>
+ Massa ultricies mi</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+</div>
+<div class="col-3">
+
+<div class="card">
+  <div class="card-header">
+  <h6>Ultimate</h6>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">$49 / month</h5>
+    
+    <p class="card-text">Aida dere <br>
+Nec feugiat nisl <br>
+Nulla at volutpat dola <br>
+Pharetra massa <br>
+ Massa ultricies mi </p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- accordian secrion -->
+<section class="accordion-sect">
+ <section class="accordians">
+ <button class="btn">F.A.Q</button>
+<h2>Frequently Asked <span style="color:blue ;">Questions</span></h2>
+<div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+      <h5> Non consectetur a erat nam at lectus urna duis?</h5>
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+     <h5>Feugiat scelerisque varius morbi enim nunc faucibus?</h5>
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+      <h5>Dolor sit amet consectetur adipiscing elit pellentesque?</h5>
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at elementum eu facilisis sed odio morbi quis
+      </div>
+    </div>
+  </div>
+  
+   <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+     <h5>Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?</h5>
+      </button>
+   </h2>
+    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+         Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa tincidunt dui.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+     <h5>Tempus quam pellentesque nec nam aliquam sem et tortor?</h5>
+      </button>
+   </h2>
+    <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+           Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est ante in. Nunc vel risus commodo viverra maecenas accumsan. Sit amet nisl suscipit adipiscing bibendum est. Purus gravida quis blandit turpis cursus in
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+      <h5> Perspiciatis quod quo quos nulla quo illum ullam?</h5>
+      </button>
+   </h2>
+    <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+           Enim ea facilis quaerat voluptas quidem et dolorem. Quis et consequatur non sed in suscipit sequi. Distinctio ipsam dolore et.
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+</section>
+
+<section class="form-sect">
+ <div>
+  <button>CONTACT</button>
+  <h2>Need Help?  <span style="color:blue ;">Contact Us</span></h2>
+  </div>
+<!-- contact section -->
+ <div class="container-fluid">
+  <div class="row">
+  <div class="col-6 address">
+ 
+<div>
+  <i class="fa fa-map"></i>
+<h4>Address</h4>
+<p>A108 Adam Street, New York, NY 535022</p>
+</div>
+<div>
+  <i class="fa fa-phone"></i>
+<h4>Call Us</h4>
+<p>+1 5589 55488 55</p>
+</div>
+<div>
+<i class="fa fa-envelope"></i>
+<h4>Email Us</h4>
+<p>info@example.com</p>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="col-6">
+<!-- form -->
+ <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Your Name</label>
+    <input type="Name" class="form-control" id="exampleInputName" aria-describedby="nameHelp">
+    <div id="nameHelp" class="form-text"></div>
+   
+  </div>
+   <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="Email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text"></div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputText" class="form-label">Subject</label>
+    <input type="text" class="form-control" id="exampleInputText">
+  </div>
+    <div class="mb-3">
+    <label for="exampleInputText" class="form-label">Message</label>
+    <input type="text" class="form-control text-area" id="exampleInputText">
+  </div>
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  
+
+</form>
+
+</div>
+</div>
+</div>
+
+  </div>
+  </div>
+
+</section>
+<section class="last-sect">
+  <h3>Join Our Newsletter</h3>
+  <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+  <input class="sub-div">  <button class="sub-btn">Subscribe</button>
+</section>
+
+  <footer>
+    <section class="footer">
+    <div>
+      <h5>BizLand</h5>
+      <p>A108 Adam Street <br>
+
+New York, NY 535022
+<br>
+
+ <span style="font-weight: 700;">Phone: </span> +1 5589 55488 55
+<br>
+<span style="font-weight: 700;"> Email:</span> info@example.com</p>
+    </div>
+    <div>
+      <h5>Useful Links</h5>
+      <p>
+Home <br>
+About us <br>
+Services <br>
+Terms of service</p>
+    </div>
+    <div>
+      <h5>Our Services</h5>
+      <p>
+Web Design <br>
+Web Development <br>
+Product Management <br>
+Marketing</p>
+    </div>
+    <div>
+      <h5>Follow Us</h5>
+      <p>Cras fermentum odio eu feugiat lide par naso tierra videa <br> magna derita valies</p>
+    </div>
+    </section>
+  </footer>
+  <p class="copy">© Copyright  <span style="font-weight: 700;">BizLand </span>All Rights Reserved
+<br>
+Designed by <span style="color:blue ;"> BootstrapMade</span></p>
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    // Observe each section-
+    const divs = document.querySelectorAll("div");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+        }
+      });
+    }, { threshold: 0.2 });
+
+  divs.forEach(div => observer.observe(div));
+  </script>
+
+   <!-- <script>
+    const progressBar=docoment.queryselector('.progress-bar') 
+
+    let progress=0;
+
+    function updateprogress(){
+        progress+=10;
+        progressBar.style.width='${progress}%';
+        progressBar.textcontent='${progress}%'
+    } -->
+    <!-- setinterval(updateprogress,1000); // update every 1 second -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+ 
+</body>
+</html>
